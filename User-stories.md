@@ -1,6 +1,6 @@
 Alice works at the local heritage center. She wants to scans an old book on the diybookscanner.
 
-First, she switches on the general power switch. The scanner controller board starts booting. Now she switches on both cameras. She sees the URL of the scanner web interface on a sticker glued to the scanner. She enters it into the web browser on her tablet. It takes a bit of time before the page loads.
+First, she switches on the general power switch. The scanner controller board starts booting. Now she switches on both cameras. She sees the URL of the scanner web interface on a sticker glued to the scanner. _[there is some magic in this statement; how is she connected? via wifi?]_ She enters it into the web browser on her tablet. It takes a bit of time before the page loads _[this shouldn't be just empty loading time, the scanner should let her know that it is doing something_].
 
 The web interface shows her there is a problem with the scanner. It is unable to find its two cameras entirely. It suggests her to start by checking the USB and power cabling and making sure they are both switched on. She does that and notices that for some reason, the USB cables were unplugged. She plugs them back in again.
 
