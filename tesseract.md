@@ -1,0 +1,1 @@
+* tesseract performance with opencl: http://www.sk-spell.sk.cx/tesseract-meets-the-opencl-first-test
