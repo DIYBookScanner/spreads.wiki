@@ -13,8 +13,8 @@ Reverse Depends:
   python-nxt
   python-expeyes
 </pre>
-* quisk: exotic sound related usb hardware
-* pymissile: Marks and Spencer usb toy missile control (25 popcon submitters)
-* python-yubico: yubikey control
-* python-nxt: lego nxt control
-* python-expeyes: Expeyes box control (Indian scientific experiments)
+* quisk: exotic sound related usb hardware (popcon inst: 121, rank 25252)
+* pymissile: Marks and Spencer usb toy missile control (popcon inst: 30, rank 46195)
+* python-yubico: yubikey control (popcon inst: 30, rank 41165)
+* python-nxt: lego nxt control (popcon inst:n/a, rank n/a)
+* python-expeyes: Expeyes box control Indian scientific experiments (popcon inst: n/a)
