@@ -1,3 +1,9 @@
+### Python packaging in Debian
+https://wiki.debian.org/Teams/PythonModulesTeam
+https://wiki.debian.org/Teams/PythonAppsPackagingTeam
+http://python-modules.alioth.debian.org/python-modules-policy.html
+http://python-apps.alioth.debian.org/policy.html
+
 ### Python-usb 1.0
 * chdkcamera depends on pyusb 1.0b 
 * debian has pyusb [0.4.3](https://packages.debian.org/search?keywords=python-usb&searchon=names&suite=all&section=all) in sid
