@@ -14,7 +14,7 @@ Reverse Depends:
   python-expeyes
 </pre>
 * quisk: exotic sound related usb hardware
-* pymissile: Marks and Spencer usb toy missile control
+* pymissile: Marks and Spencer usb toy missile control (25 popcon submitters)
 * python-yubico: yubikey control
 * python-nxt: lego nxt control
 * python-expeyes: Expeyes box control (Indian scientific experiments)
