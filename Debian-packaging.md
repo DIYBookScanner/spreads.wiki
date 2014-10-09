@@ -24,3 +24,7 @@ Reverse Depends:
 * python-yubico: yubikey control (popcon inst: 30, rank 41165, maintainer: "1.0b would be better for us")
 * python-nxt: lego nxt control (popcon inst:n/a, rank n/a, maintainer: "ok with experimental so I can test python-nxt with a pyusb 1.0 patch")
 * python-expeyes: Expeyes box control Indian scientific experiments (popcon inst: n/a, maintainer: "please upload 1.0 to experimental or if not possible to mentors.debian.net so I can test")
+
+### jbig2enc
+* potential patent issues in the US according to ftpmaster
+* https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=512518
