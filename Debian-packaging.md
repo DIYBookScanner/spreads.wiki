@@ -28,6 +28,7 @@ Reverse Depends:
 ### jbig2enc
 * potential patent issues in the US according to ftpmaster
 * https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=512518
+* could be expired already - https://github.com/agl/jbig2enc/blob/master/doc/PATENTS and http://www.cl.cam.ac.uk/~mgk25/jbigkit/patents/
 
 ### pdfbeads
 * pdfbeads does the pdf generation and ocr layer integration
