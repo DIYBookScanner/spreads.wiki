@@ -28,3 +28,7 @@ Reverse Depends:
 ### jbig2enc
 * potential patent issues in the US according to ftpmaster
 * https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=512518
+
+### pdfbeads
+* pdfbeads does the pdf generation and ocr layer integration
+* it can compress using jbig2enc, but also plain ccitt g4 compression => our only option to get this into debian
