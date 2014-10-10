@@ -35,4 +35,4 @@ Reverse Depends:
 ### pdfbeads
 * pdfbeads does the pdf generation and ocr layer integration
 * https://github.com/ifad/pdfbeads/blob/master/bin/pdfbeads#L98-L105 : it compresses using jbig2enc by default, but also plain ccitt g4 compression
-* g4 might be our only option to get this into debian
+* g4 might be our only option to get this into debian if the patent is still actively enforced
