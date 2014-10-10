@@ -34,6 +34,6 @@ Reverse Depends:
 
 ### pdfbeads
 * pdfbeads does the pdf generation and ocr layer integration
-* https://github.com/ifad/pdfbeads/blob/master/bin/pdfbeads#L98-L105 : it compresses using jbig2enc by default, but also plain ccitt g4 compression
+* https://github.com/ifad/pdfbeads/blob/master/bin/pdfbeads#L98-L105 : it compresses using jbig2enc by default, with ccitt g4 compression as a fallback
 * g4 might be our only option to get this into debian if the patent is still actively enforced
 * patch in a warning about missing jbig2enc? that might be a good hint, and is easily feasible. See https://github.com/DIYBookScanner/spreads/issues/145#issuecomment-58624657 .
