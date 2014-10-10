@@ -28,7 +28,9 @@ Reverse Depends:
 ### jbig2enc
 * potential patent issues in the US according to ftpmaster
 * https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=512518
-* could be expired already - https://github.com/agl/jbig2enc/blob/master/doc/PATENTS and http://www.cl.cam.ac.uk/~mgk25/jbigkit/patents/
+* jbig1 expired already - https://github.com/agl/jbig2enc/blob/master/doc/PATENTS and http://www.cl.cam.ac.uk/~mgk25/jbigkit/patents/
+* jbig2 expiration less clear: spec from 1999, Korean patent from 1997 referenced in spec (so 2017? 2018?) 
+* is asking deb-multimedia.org to include this a good idea?
 
 ### pdfbeads
 * pdfbeads does the pdf generation and ocr layer integration
