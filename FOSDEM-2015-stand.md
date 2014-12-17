@@ -23,7 +23,7 @@ The promise to the FOSDEM organisers is to have two people permanently staffing 
 
 ### Sunday 20150201
 | Time  | Stand staff 1         | Stand staff 2 |
-| --------------------------------------------- |
+| ----- | --------------------- | ------------- |
 | 09:00 | your name here? | your name here? |
 | 10:00 | Mark | your name here? |
 | 11:00 | your name here? | your name here? |
