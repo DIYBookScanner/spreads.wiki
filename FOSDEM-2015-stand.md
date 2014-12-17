@@ -11,30 +11,30 @@ The promise to the FOSDEM organisers is to have two people permanently staffing 
 ### Saturday 20150131:
 | Time  | Stand staff 1         | Stand staff 2 |
 | ----- | --------------------- | ------------- |
-| 09:00 | your name here? | your name here? |
-| 10:00 | your name here? | your name here? |
-| 11:00 | your name here? | your name here? |
-| 12:00 | your name here? | your name here? |
-| 13:00 | your name here? | your name here? |
-| 14:00 | your name here? | your name here? |
-| 15:00 | your name here? | your name here? |
-| 16:00 | your name here? | your name here? |
-| 17:00 | your name here? | your name here? |
-| 18:00 | your name here? | your name here? |
+| 09:00 | (Jānis) | your name here? |
+| 10:00 | (Jānis) | your name here? |
+| 11:00 | (Jānis) | your name here? |
+| 12:00 | (Jānis) | your name here? |
+| 13:00 | (Jānis) | your name here? |
+| 14:00 | (Jānis) | your name here? |
+| 15:00 | (Jānis) | your name here? |
+| 16:00 | (Jānis) | your name here? |
+| 17:00 | (Jānis) | your name here? |
+| 18:00 | (Jānis) | your name here? |
 
 ### Sunday 20150201
 | Time  | Stand staff 1         | Stand staff 2 |
 | ----- | --------------------- | ------------- |
-| 09:00 | your name here? | your name here? |
+| 09:00 | (Jānis) | your name here? |
 | 10:00 | Mark | your name here? |
-| 11:00 | your name here? | your name here? |
-| 12:00 | your name here? | your name here? |
-| 13:00 | your name here? | your name here? |
+| 11:00 | (Jānis) | your name here? |
+| 12:00 | (Jānis) | your name here? |
+| 13:00 | (Jānis) | your name here? |
 | 14:00 | your name here? | your name here? |
-| 15:00 | your name here? | your name here? |
-| 16:00 | your name here? | your name here? |
-| 17:00 | your name here? | your name here? |
-| 18:00 | your name here? | your name here? |
+| 15:00 | (Jānis) | your name here? |
+| 16:00 | (Jānis) | your name here? |
+| 17:00 | (Jānis) | your name here? |
+| 18:00 | (Jānis) | your name here? |
 
 ## Off site preparations
 * flyer
