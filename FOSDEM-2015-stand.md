@@ -9,8 +9,9 @@
 The promise to the FOSDEM organisers is to have two people permanently staffing the booth for the whole weekend. This might seem like overkill, but it is really needed, especiallt at peak hours.
 
 ### Saturday 20150131:
+| Time  | Stand staff 1         | Stand staff 2 |
+| ----- | --------------------- | ------------- |
 | 09:00 | your name here? | your name here? |
-| ----------------------------------------- |
 | 10:00 | your name here? | your name here? |
 | 11:00 | your name here? | your name here? |
 | 12:00 | your name here? | your name here? |
