@@ -23,8 +23,8 @@
  - libusb :white_check_mark:
  - lupa https://github.com/scoder/lupa
  - chdkptp https://github.com/svn2github/chdkptp (patched!)
-  + IUP http://www.tecgraf.puc-rio.br/iup/ (patched-out)
-  + CD http://www.tecgraf.puc-rio.br/cd/  (patched-out)
+   + IUP http://www.tecgraf.puc-rio.br/iup/ (patched-out)
+   + CD http://www.tecgraf.puc-rio.br/cd/  (patched-out)
 * gphoto2-cffi >= 0.2 https://github.com/jbaiter/gphoto2-cffi
  - python-cffi > 0.8 :white_check_mark:
  - python-enum34 > 1.0.1 :white_check_mark:
