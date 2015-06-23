@@ -37,7 +37,11 @@
 * tornado >= 4.0 :white_check_mark:
 * Wand >= 0.3.5 :white_check_mark:
 * ScanTailor-enhanced http://sourceforge.net/p/scantailor/code/ci/enhanced/tree/ :?:
-* pdfbeads http://rubygems.org/gems/pdfbeads
+* pdfbeads https://github.com/ifad/pdfbeads
+ - ruby :white_check_mark:
+ - jbig2enc
+ - ruby-rmagic :white_check_mark:
+ - ruby-nokogiri :white_check_mark:
 * djvubind :white_check_mark:
 
 ### Python-usb 1.0
