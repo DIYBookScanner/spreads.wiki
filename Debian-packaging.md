@@ -1,8 +1,41 @@
-### Python packaging in Debian
+## Python packaging in Debian
 * https://wiki.debian.org/Teams/PythonModulesTeam
 * https://wiki.debian.org/Teams/PythonAppsPackagingTeam
 * http://python-modules.alioth.debian.org/python-modules-policy.html
 * http://python-apps.alioth.debian.org/policy.html
+
+## Dependency tree for spreads
+
+* colorama >= 0.2.4 :white_check_mark:
+* PyYAML >= 3.10 :white_check_mark:
+* futures >= 2.1 :white_check_mark:
+* blinker >= 1.3 :white_check_mark:
+* roman >= 2.0.0 :white_check_mark:
+* psutil >= 2.0.0 :white_check_mark:
+* isbnlib >= 3.3.8 https://github.com/xlcnd/isbnlib
+* enum34 >= 1.0.3 :white_check_mark:
+* pathlib >= 1.0.1 :white_check_mark:
+* jpegtran-cffi >= 0.4 https://github.com/jbaiter/jpegtran-cffi
+** cffi :white_check_mark:
+** libjpeg > 8 :white_check_mark:
+* chdkptp.py >= 0.1.3 https://github.com/jbaiter/chdkptp.py
+** lua5.2 :white_check_mark:
+** libusb :white_check_mark:
+** lupa https://github.com/scoder/lupa
+** chdkptp https://github.com/svn2github/chdkptp (patched!)
+*** IUP http://www.tecgraf.puc-rio.br/iup/ (patched-out)
+*** CD http://www.tecgraf.puc-rio.br/cd/  (patched-out)
+* gphoto2-cffi >= 0.2 https://github.com/jbaiter/gphoto2-cffi
+** python-cffi > 0.8 :white_check_mark:
+** python-enum34 > 1.0.1 :white_check_mark:
+* PySide >= 1.2.1 :white_check_mark:
+* hidapi-cffi >= 0.1 https://github.com/jbaiter/hidapi-cffi
+** libhidapi-libusb0 :white_check_mark:
+* Flask >= 0.10.1 :white_check_mark:
+* requests >= 2.2.0 :white_check_mark:
+* zipstream >= 1.0.2 :white_check_mark:
+* tornado >= 4.0 :white_check_mark:
+* Wand >= 0.3.5 :white_check_mark:
 
 ### Python-usb 1.0
 * chdkcamera depends on pyusb 1.0b 
@@ -24,6 +57,7 @@ Reverse Depends:
 * python-yubico: yubikey control (popcon inst: 30, rank 41165, maintainer: "1.0b would be better for us")
 * python-nxt: lego nxt control (popcon inst:n/a, rank n/a, maintainer: "ok with experimental so I can test python-nxt with a pyusb 1.0 patch")
 * python-expeyes: Expeyes box control Indian scientific experiments (popcon inst: n/a, maintainer: "please upload 1.0 to experimental or if not possible to mentors.debian.net so I can test")
+* There is now a pyusb 1.0 in experimental
 
 ### jbig2enc
 * potential patent issues in the US according to ftpmaster
