@@ -36,7 +36,7 @@
 * zipstream >= 1.0.2 :white_check_mark:
 * tornado >= 4.0 :white_check_mark:
 * Wand >= 0.3.5 :white_check_mark:
-* ScanTailor-enhanced http://sourceforge.net/p/scantailor/code/ci/enhanced/tree/ :?:
+* ScanTailor-enhanced http://sourceforge.net/p/scantailor/code/ci/enhanced/tree/
 * pdfbeads https://github.com/ifad/pdfbeads
  - ruby :white_check_mark:
  - jbig2enc
