@@ -36,6 +36,9 @@
 * zipstream >= 1.0.2 :white_check_mark:
 * tornado >= 4.0 :white_check_mark:
 * Wand >= 0.3.5 :white_check_mark:
+* ScanTailor-enhanced http://sourceforge.net/p/scantailor/code/ci/enhanced/tree/ :?:
+* pdfbeads http://rubygems.org/gems/pdfbeads
+* djvubind :white_check_mark:
 
 ### Python-usb 1.0
 * chdkcamera depends on pyusb 1.0b 
