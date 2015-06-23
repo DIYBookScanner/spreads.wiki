@@ -44,6 +44,9 @@
  - ruby-nokogiri :white_check_mark:
 * djvubind :white_check_mark:
 
+
+## Problematic packages
+
 ### Python-usb 1.0
 * chdkcamera depends on pyusb 1.0b 
 * debian has pyusb [0.4.3](https://packages.debian.org/search?keywords=python-usb&searchon=names&suite=all&section=all) in sid
@@ -70,8 +73,7 @@ Reverse Depends:
 * potential patent issues in the US according to ftpmaster
 * https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=512518
 * jbig1 expired already - https://github.com/agl/jbig2enc/blob/master/doc/PATENTS and http://www.cl.cam.ac.uk/~mgk25/jbigkit/patents/
-* jbig2 expiration less clear: spec from 1999, Korean patent from 1997 referenced in spec (so 2017? 2018?) 
-* is asking deb-multimedia.org to include this a good idea?
+* jbig2 expiration also clear: spec from 1999, Korean patent from 1997 referenced in spec - patent application 10-1997-0068093 (10-97-068093), granted in 2001 as 10-0312810-0000, expired in 2004. 10. 13 due to "Non-payment of Registration Fee"
 
 ### pdfbeads
 * pdfbeads does the pdf generation and ocr layer integration
