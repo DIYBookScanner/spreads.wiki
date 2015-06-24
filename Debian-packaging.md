@@ -47,7 +47,7 @@
 Legend:
 * :white_check_mark: - already was packaged
 * :ballot_box_with_check: - packaged
-* :soon: - todo
+* :soon: - to do before first Spreads release can be packaged
 
 ## Problematic packages
 
