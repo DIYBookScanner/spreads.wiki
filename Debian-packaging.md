@@ -12,10 +12,10 @@
 * blinker >= 1.3 :white_check_mark:
 * roman >= 2.0.0 :white_check_mark:
 * psutil >= 2.0.0 :white_check_mark:
-* isbnlib >= 3.3.8 https://github.com/xlcnd/isbnlib
+* isbnlib >= 3.3.8 https://github.com/xlcnd/isbnlib :soon:
 * enum34 >= 1.0.3 :white_check_mark:
 * pathlib >= 1.0.1 :white_check_mark:
-* jpegtran-cffi >= 0.4 https://github.com/jbaiter/jpegtran-cffi
+* jpegtran-cffi >= 0.4 https://github.com/jbaiter/jpegtran-cffi :soon:
  - cffi :white_check_mark:
  - libjpeg > 8 :white_check_mark:
 * chdkptp.py >= 0.1.3 https://github.com/jbaiter/chdkptp.py
@@ -25,11 +25,11 @@
  - chdkptp https://github.com/svn2github/chdkptp (patched!)
    + IUP http://www.tecgraf.puc-rio.br/iup/ (patched-out)
    + CD http://www.tecgraf.puc-rio.br/cd/  (patched-out)
-* gphoto2-cffi >= 0.2 https://github.com/jbaiter/gphoto2-cffi
+* gphoto2-cffi >= 0.2 https://github.com/jbaiter/gphoto2-cffi :soon:
  - python-cffi > 0.8 :white_check_mark:
  - python-enum34 > 1.0.1 :white_check_mark:
 * PySide >= 1.2.1 :white_check_mark:
-* hidapi-cffi >= 0.1 https://github.com/jbaiter/hidapi-cffi
+* hidapi-cffi >= 0.1 https://github.com/jbaiter/hidapi-cffi :soon:
  - libhidapi-libusb0 :white_check_mark:
 * Flask >= 0.10.1 :white_check_mark:
 * requests >= 2.2.0 :white_check_mark:
