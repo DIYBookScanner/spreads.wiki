@@ -15,7 +15,7 @@
 * isbnlib >= 3.3.8 https://github.com/xlcnd/isbnlib :ballot_box_with_check:
 * enum34 >= 1.0.3 :white_check_mark:
 * pathlib >= 1.0.1 :white_check_mark:
-* jpegtran-cffi >= 0.4 https://github.com/jbaiter/jpegtran-cffi :soon:
+* jpegtran-cffi >= 0.4 https://github.com/jbaiter/jpegtran-cffi :ballot_box_with_check:
  - cffi :white_check_mark:
  - libjpeg > 8 :white_check_mark:
 * chdkptp.py >= 0.1.3 https://github.com/jbaiter/chdkptp.py
