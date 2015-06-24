@@ -12,7 +12,7 @@
 * blinker >= 1.3 :white_check_mark:
 * roman >= 2.0.0 :white_check_mark:
 * psutil >= 2.0.0 :white_check_mark:
-* isbnlib >= 3.3.8 https://github.com/xlcnd/isbnlib :soon:
+* isbnlib >= 3.3.8 https://github.com/xlcnd/isbnlib :ballot_box_with_check:
 * enum34 >= 1.0.3 :white_check_mark:
 * pathlib >= 1.0.1 :white_check_mark:
 * jpegtran-cffi >= 0.4 https://github.com/jbaiter/jpegtran-cffi :soon:
@@ -44,6 +44,10 @@
  - ruby-nokogiri :white_check_mark:
 * djvubind :white_check_mark:
 
+Legend:
+* :white_check_mark: - already was packaged
+* :ballot_box_with_check: - packaged
+* :soon: - todo
 
 ## Problematic packages
 
