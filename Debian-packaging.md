@@ -33,7 +33,7 @@
  - libhidapi-libusb0 :white_check_mark:
 * Flask >= 0.10.1 :white_check_mark:
 * requests >= 2.2.0 :white_check_mark:
-* zipstream >= 1.0.2 :white_check_mark:
+* zipstream >= 1.0.2 :ballot_box_with_check:
 * tornado >= 4.0 :white_check_mark:
 * Wand >= 0.3.5 :white_check_mark:
 * ScanTailor-enhanced http://sourceforge.net/p/scantailor/code/ci/enhanced/tree/
