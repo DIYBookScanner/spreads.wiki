@@ -29,7 +29,7 @@
  - python-cffi > 0.8 :white_check_mark:
  - python-enum34 > 1.0.1 :white_check_mark:
 * PySide >= 1.2.1 :white_check_mark:
-* hidapi-cffi >= 0.1 https://github.com/jbaiter/hidapi-cffi :soon:
+* hidapi-cffi >= 0.1 https://github.com/jbaiter/hidapi-cffi :ballot_box_with_check:
  - libhidapi-libusb0 :white_check_mark:
 * Flask >= 0.10.1 :white_check_mark:
 * requests >= 2.2.0 :white_check_mark:
