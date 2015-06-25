@@ -25,7 +25,7 @@
  - chdkptp https://github.com/svn2github/chdkptp (patched!)
    + IUP http://www.tecgraf.puc-rio.br/iup/ (patched-out)
    + CD http://www.tecgraf.puc-rio.br/cd/  (patched-out)
-* gphoto2-cffi >= 0.2 https://github.com/jbaiter/gphoto2-cffi :soon:
+* gphoto2-cffi >= 0.2 https://github.com/jbaiter/gphoto2-cffi :ballot_box_with_check:
  - python-cffi > 0.8 :white_check_mark:
  - python-enum34 > 1.0.1 :white_check_mark:
 * PySide >= 1.2.1 :white_check_mark:
